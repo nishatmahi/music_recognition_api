@@ -1,0 +1,6 @@
+__pycache__/
+.vscode
+.venv
+assets/downloaded
+assets/toRecognize
+*.log

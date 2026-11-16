@@ -1,0 +1,12 @@
+librosa
+numpy
+pandas
+matplotlib
+fastapi
+uvicorn
+aiosqlite
+websockets
+python-multipart
+pytube
+pydub
+yt-dlp
